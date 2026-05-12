@@ -2769,6 +2769,8 @@ function loginUser ($userId, $remember)
         return false;
     }
 
+    session_regenerate_id(true);
+
     // Setup Cookie/Session
     if ($remember >= 1)
     {
